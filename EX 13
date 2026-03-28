@@ -1,0 +1,5 @@
+print("NAME:SHAIKH ROZYBUSHRA UIN:251A006")
+a=24
+b=12
+print(a+b)
+input()
